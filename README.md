@@ -24,7 +24,6 @@ Participants are required to investigate the supplied file hashes and URLs, dete
 |---|---|
 | `hashes.txt` | File hashes provided for investigation |
 | `urls.txt` | URLs provided for investigation |
-| `domains.txt` | Domain indicators, if separately supplied or extracted |
 | `ip-addresses.txt` | IP address indicators, if separately supplied or extracted |
 | `indicators.csv` | Consolidated IOC investigation register |
 
