@@ -1,0 +1,20 @@
+# DIRLAB Threat Intelligence Exercise 001
+# File Hash Indicators
+#
+# Purpose: Investigation and enrichment of supplied file hashes.
+# Exercise: Suspected Phishing Campaign Against DIRLAB
+#
+# Instructions:
+# 1. Identify the hash algorithm (MD5, SHA1, SHA256, etc.).
+# 2. Search the hash using appropriate threat intelligence platforms.
+# 3. Record the detection results and supporting evidence.
+# 4. Determine the indicator classification.
+#
+# Format: One hash per line.
+# Add your supplied hashes below.
+
+- 7DBD0DF279062090C34F796EFC7DD239ECCD46B99B67AAC370D6048D5ADBB9EC
+- 002ce0d28ec990aadbbc89df457189de37d8adaadc9c084b78eb7be9a9820c81
+- e4d098122d676445d7e89826b59fe891a9bb9d3c78226e402406688cae0f7a62
+- 04631dabeccc7d887cc5317c6de48266272f1c90920d644c08895bc956ba3b3b
+- 9389a00c0f655dbddcb4fa420c4690b7d0ca672e19771a0f5f2e3479f31a7232
