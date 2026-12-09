@@ -3,12 +3,6 @@
 
 Exercise: Suspected Phishing Campaign Against DIRLAB
 
-# Instructions:
-1. Identify the hash algorithm (MD5, SHA1, SHA256, etc.).
-2. Search the hash using appropriate threat intelligence platforms.
-3. Record the detection results and supporting evidence.
-4. Determine the indicator classification.
-
 #HASHES
 - 7DBD0DF279062090C34F796EFC7DD239ECCD46B99B67AAC370D6048D5ADBB9EC
 - 002ce0d28ec990aadbbc89df457189de37d8adaadc9c084b78eb7be9a9820c81
