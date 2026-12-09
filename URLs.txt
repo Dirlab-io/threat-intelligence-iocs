@@ -1,0 +1,11 @@
+# DIRLAB Threat Intelligence Exercise 001
+
+Note: URLs have been defanged to prevent accidental execution
+
+- hxxp[://]vxvault[.]net//ViriList.php
+- hxxps[://]www[.]authorityhacker[.]com/successful-affiliate-websites-examples/
+- http[://]goalgoof[.]com/
+- hxxps[://]drive[.]google[.]com/uc?export=download&id=1bstuGMLer-fbJbcGG5JiqnleKTSKvq5y 
+- http[://]walmartforchristmas[.]website/ 
+- hxxp[://]updetadobe[.]blogspot[.]com/atom[.]xml 
+- theannoyingsite[.]com
